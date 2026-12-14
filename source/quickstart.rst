@@ -4,7 +4,7 @@
 Step by step
 ************
 
-Install esm_tools first, by following the instructions at https://esm-tools.readthedocs.io/en/latest/installation.html#esm-tools. Everything below assumes it is on your path, and that you have picked a setup from :doc:`model_family`.
+Install esm_tools first, by following the instructions at https://esm-tools.readthedocs.io/en/latest/installation.html#esm-tools. Everything below assumes it is on your path, that you have picked a setup from :doc:`model_family`, and that you already have access to the source repositories (see :ref:`sec_source_access`, which takes a few days to come through).
 
 AWI-CM3 and AWI-ESM3
 ====================
