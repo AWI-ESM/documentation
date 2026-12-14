@@ -41,7 +41,7 @@ There is no public download of AWI-CM3 or AWI-ESM3 yet. One is planned for the t
 - **Up to v3.3**: everything comes from the ``ec-earth`` group on https://gitlab.dkrz.de.
 - **From v3.4 on**: OpenIFS 48r1, OASIS3-MCT 5 and LPJ-GUESS 4.1 are repositories we share with EC-Earth 4, and they live on the EC-Earth development platform at SMHI, https://git.smhi.se. XIOS and the remaining pieces still come from https://gitlab.dkrz.de, so you need both accounts.
 
-Being approved takes days on both servers, not minutes, so start both requests at the same time rather than one after the other.
+Being approved may take days on both servers, so start both requests at the same time rather than one after the other.
 
 DKRZ GitLab
 -----------
