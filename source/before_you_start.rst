@@ -29,7 +29,7 @@ AWI-ESM3-is adds:
 
 AWI-ESM3-cc adds:
 
-- **REcoM**: carries no licence file at the time of writing, so ask the REcoM developers before redistributing anything built from it. https://github.com/RECOM-Regulated-Ecosystem-Model/REcoM
+- **REcoM**: Apache-2.0, no registration. https://github.com/RECOM-Regulated-Ecosystem-Model/REcoM
 
 .. _sec_source_access:
 
