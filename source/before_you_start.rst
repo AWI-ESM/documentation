@@ -80,4 +80,10 @@ Each should print one commit hash followed by ``HEAD``. To stop git asking for y
 
 Supported HPCs
 ==============
-While the model can be run on a home computer, it is more commonly used on high performance computers. The model is currently supported on albedo@awi.de, levante@dkrz.de, juwels@fz-juelich.de, aleph@ipcc.kr, blogin@hlrn.de, glogin@hlrn.de. Simulations at other computing centers may require a bit more setup work (environment, library & compiler settings, download of inital & boundary conditions as well as meshes). To ensure that on your HPC system the library toolchain for AWI-CM3 and AWI-ESM3 is installed with the required options and library versions, we suggest to use: https://github.com/AWI-ESM/install_libs
+While the model can be run on a home computer, it is more commonly used on high performance computers. Supported here means that esm_tools knows the machine, names an input pool for it and ships runscripts for it:
+
+- **Levante** (DKRZ): the current versions (v3.4 and v3.5), including AWI-ESM3-cc and AWI-ESM3-is.
+- **Albedo** (AWI): the current versions (v3.4 and v3.5), including AWI-ESM3-cc and AWI-ESM3-is.
+- **blogin** (NHR@ZIB, Berlin): AWI-CM3 v3.4.3 and AWI-ESM3 v3.4.2 and v3.4.3, nothing from v3.5 yet. There is no shared input pool on blogin yet, so ``pool_dir`` points at the copy the port was tested with.
+
+JUWELS and Aleph have runscripts only for older versions (up to v3.3 and v3.1 respectively) and have not been brought forward to OpenIFS 48r1. Simulations at other computing centers may require a bit more setup work (environment, library & compiler settings, download of inital & boundary conditions as well as meshes). To ensure that on your HPC system the library toolchain for AWI-CM3 and AWI-ESM3 is installed with the required options and library versions, we suggest to use: https://github.com/AWI-ESM/install_libs
